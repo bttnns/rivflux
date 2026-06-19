@@ -1,4 +1,8 @@
 # rivian - x logger (rivflux)
+
+> **Looking for the hosted product?** rivflux's successor, **Red Switchboard**, lives at
+> [switchboard.red](https://switchboard.red). This repo is the legacy rivflux v1/v2 logger.
+
 decentralized data logger for rivian vehicles, or at least the r1t. This project is not affiliated with Rivian and should be viewed as an unsupported third party integration and any changes on Rivian's side could break this app at anytime.
 
 This uses the rivian app api, which seems to be okay in my experience but I am not sure Rivian's official stance on 3rd party tools like this one.  Please continue at your own risk.
