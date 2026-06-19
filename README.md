@@ -2,6 +2,9 @@
 
 A tool to collect and visualize Rivian vehicle data using InfluxDB and Grafana.
 
+> **Looking for the hosted product?** rivflux's successor, **Red Switchboard**, lives at
+> [switchboard.red](https://switchboard.red). This repo is the legacy rivflux v1/v2 logger.
+
 ## Features
 
 - Collects vehicle data directly from Rivian's API
@@ -23,7 +26,7 @@ A tool to collect and visualize Rivian vehicle data using InfluxDB and Grafana.
 
 1. Clone the repository:
 ```bash
-git clone git@github.com:rivflux/rivflux.git
+git clone git@github.com:bttnns/rivflux.git
 cd rivflux
 ```
 
@@ -43,7 +46,7 @@ docker-compose up -d
 
 1. Clone the repository:
 ```bash
-git clone git@github.com:rivflux/rivflux.git
+git clone git@github.com:bttnns/rivflux.git
 cd rivflux
 ```
 
